@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Birthday 🌙</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Georgia, serif;
+  background:#000;
+  color:white;
+}
+
+.section{
+  min-height:100vh;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+}
+
+.content{
+  position:relative;
+  z-index:2;
+  padding:20px;
+  max-width:600px;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="section" id="s1" style="background-image:url('img1.jpg')">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Today is your day 🌙</h1>
+    <p>Before anyone else says anything…</p>
+
+    <audio controls loop>
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button onclick="document.getElementById('s2').scrollIntoView({behavior:'smooth'})">
+      Next ↓
+    </button>
+
+    <footer style="margin-top:30px;font-size:14px;opacity:0.8;">
+      Always be there for you, from me
+    </footer>
+  </div>
+</section>
+
+<section class="section" id="s2" style="background-image:url('img2.jpg')">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>22 already</h1>
+    <p>Quiet. Calm. Still you.</p>
+
+    <footer style="margin-top:30px;font-size:14px;opacity:0.8;">
+      Always be there for you, from me
+    </footer>
+  </div>
+</section>
+
+</body>
+</html>
